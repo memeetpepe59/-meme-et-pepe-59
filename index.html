@@ -1,836 +1,902 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mémé et Pépé aux petits oignons – Aide à domicile à Lezennes</title>
+  <meta name="description" content="Livraison de courses, lessive, repassage et promenade d'animaux de compagnie à Lezennes et dans un rayon de 6 km. Services de proximité humains et sans engagement.">
+  <meta property="og:site_name" content="Mémé et Pépé aux petits oignons">
+  <meta property="og:title" content="Mémé et Pépé aux petits oignons">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://memeetpepe59.github.io/-meme-et-pepe-59/">
   <link rel="icon" type="image/png" href="assets/logo.png">
-<meta property="og:site_name" content="Mémé et Pépé aux petits oignons">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mémé et Pépé aux petits oignons</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
-<style>
-:root {
- @media (max-width: 768px) {
-  nav, .nav-links, .menu {
-    display: none !important;
+  <!-- Données structurées pour aider Google à afficher le nom du site -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Mémé et Pépé aux petits oignons",
+    "alternateName": "Mémé et Pépé",
+    "url": "https://memeetpepe59.github.io/-meme-et-pepe-59/"
   }
-} 
---bg-light: #F8F5EE;
---bg-green-light: #E4ECE1;
---green-dark: #2F4F39;
---green-text: #3D5A45;
---brown: #C06B3E;
---brown-hover: #A5572E;
---card-bg: #FAF8F3;
---text-main: #333333;
---white: #FFFFFF;
-}
-
-* {
-box-sizing: border-box;
-margin: 0;
-padding: 0;
-}
-
-body {
-font-family: 'Plus Jakarta Sans', sans-serif;
-background-color: var(--bg-light);
-color: var(--text-main);
-line-height: 1.6;
-}
-
-/* Header & Navigation */
-header {
-background-color: var(--bg-light);
-padding: 1rem 5%;
-position: sticky;
-top: 0;
-z-index: 100;
-display: flex;
-justify-content: space-between;
-align-items: center;
-}
-
-.logo-container {
-display: flex;
-align-items: center;
-gap: 12px;
-text-decoration: none;
-}
-
-.logo-container img {
-width: 60px;
-height: 60px;
-border-radius: 50%;
-object-fit: cover;
-}
-
-.logo-text {
-font-weight: 800;
-color: var(--green-dark);
-font-size: 1.1rem;
-line-height: 1.2;
-}
-
-nav {
-display: flex;
-align-items: center;
-gap: 20px;
-}
-
-nav a {
-text-decoration: none;
-color: var(--green-dark);
-font-weight: 600;
-font-size: 0.95rem;
-}
-
-.btn-whatsapp-nav {
-background-color: var(--brown);
-color: var(--white);
-padding: 10px 20px;
-border-radius: 25px;
-text-decoration: none;
-font-weight: 700;
-display: inline-flex;
-align-items: center;
-gap: 8px;
-}
-
-/* Sections Globales */
-section {
-padding: 4rem 5%;
-}
-
-.subtitle-tag {
-text-transform: uppercase;
-font-size: 0.8rem;
-font-weight: 800;
-letter-spacing: 1px;
-color: var(--brown);
-margin-bottom: 0.5rem;
-display: block;
-text-align: center;
-}
-
-.section-title {
-text-align: center;
-font-size: 2.2rem;
-color: var(--green-dark);
-font-weight: 800;
-margin-bottom: 1rem;
-}
-
-.section-desc {
-text-align: center;
-color: var(--green-text);
-max-width: 600px;
-margin: 0 auto 3rem auto;
-}
-
-  /* Micro-animations au survol des cartes et boutons */
-.service-card, .btn-primary, .hero-card {
-transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.service-card:hover, .hero-card:hover {
-transform: translateY(-5px);
-box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-}
-
-.btn-primary:hover {
-transform: translateY(-2px);
-box-shadow: 0 4px 12px rgba(182, 200, 183, 0.4);
-}
-/* Hero Section */
-.hero {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 3rem;
-align-items: center;
-padding-top: 2rem;
-}
-
-.hero-h1 {
-font-size: 2.6rem;
-color: var(--green-dark);
-font-weight: 800;
-line-height: 1.2;
-margin-bottom: 1.5rem;
-}
-
-.hero-h1 span {
-color: var(--brown);
-text-decoration: underline;
-}
-
-.hero-p {
-color: var(--green-text);
-font-size: 1.1rem;
-margin-bottom: 2rem;
-}
-
-.hero-buttons {
-display: flex;
-gap: 15px;
-margin-bottom: 2rem;
-flex-wrap: wrap;
-}
-
-.btn-primary {
-background-color: var(--brown);
-color: var(--white);
-padding: 14px 24px;
-border-radius: 30px;
-text-decoration: none;
-font-weight: 700;
-display: inline-flex;
-align-items: center;
-gap: 8px;
-}
-
-.btn-secondary {
-background-color: transparent;
-color: var(--green-dark);
-border: 2px solid var(--green-dark);
-padding: 12px 22px;
-border-radius: 30px;
-text-decoration: none;
-font-weight: 700;
-display: inline-flex;
-align-items: center;
-gap: 8px;
-}
-
-.hero-info-list {
-list-style: none;
-color: var(--green-text);
-font-size: 0.95rem;
-}
-
-.hero-info-list li {
-margin-bottom: 0.5rem;
-}
-
-.hero-card {
-background: var(--white);
-padding: 2rem;
-border-radius: 24px;
-text-align: center;
-box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-}
-
-.hero-card img {
-width: 220px;
-height: 220px;
-border-radius: 50%;
-object-fit: cover;
-margin-bottom: 1rem;
-}
-
-/* Section Services */
-.banner-visite {
-background-color: var(--bg-green-light);
-border-radius: 20px;
-padding: 1.5rem 2rem;
-margin-bottom: 2rem;
-display: flex;
-gap: 15px;
-align-items: flex-start;
-}
-
-.banner-visite h3 {
-color: var(--green-dark);
-margin-bottom: 0.5rem;
-}
-
-.services-grid {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-gap: 2rem;
-}
-
-.service-card {
-background-color: var(--card-bg);
-border-radius: 20px;
-padding: 2rem;
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-position: relative;
-}
-
-.service-card.disabled {
-background-color: var(--bg-green-light);
-border: 2px dashed var(--green-text);
-}
-
-.badge-soon {
-position: absolute;
-top: 15px;
-left: 15px;
-background: var(--brown);
-color: white;
-font-size: 0.75rem;
-font-weight: 800;
-padding: 4px 12px;
-border-radius: 12px;
-}
-
-.service-tag {
-font-size: 0.75rem;
-font-weight: 800;
-color: #999;
-text-transform: uppercase;
-margin-bottom: 0.5rem;
-}
-
-.service-title {
-font-size: 1.4rem;
-color: var(--green-dark);
-margin-bottom: 1rem;
-}
-
-.service-list {
-list-style: none;
-margin: 1rem 0;
-color: var(--green-text);
-}
-
-.service-list li {
-margin-bottom: 0.5rem;
-}
-
-.price {
-font-size: 1.3rem;
-font-weight: 800;
-color: var(--brown);
-margin-top: 1rem;
-}
-
-.price-detail {
-font-size: 0.85rem;
-color: var(--green-text);
-font-weight: 600;
-}
-
-.tax-credit-notice {
-text-align: center;
-margin-top: 2rem;
-font-size: 0.95rem;
-color: var(--green-text);
-}
-
-/* Zone Section */
-.zone-section {
-background-color: var(--bg-green-light);
-text-align: center;
-}
-
-.city-pills {
-display: flex;
-justify-content: center;
-gap: 10px;
-flex-wrap: wrap;
-margin-top: 1.5rem;
-}
-
-.pill {
-background: var(--white);
-color: var(--green-dark);
-padding: 8px 18px;
-border-radius: 20px;
-font-weight: 700;
-font-size: 0.9rem;
-}
-
-/* How it works */
-.steps-grid {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-gap: 1.5rem;
-}
-
-.step-card {
-background: var(--card-bg);
-padding: 1.5rem;
-border-radius: 16px;
-}
-
-.step-num {
-font-size: 1.8rem;
-font-weight: 800;
-color: var(--green-text);
-opacity: 0.5;
-margin-bottom: 0.5rem;
-}
-
-.step-card h4 {
-color: var(--green-dark);
-margin-bottom: 0.5rem;
-}
-
-/* FAQ */
-.faq-section {
-background-color: var(--bg-green-light);
-}
-
-.faq-item {
-background: var(--white);
-border-radius: 16px;
-padding: 1.5rem;
-margin-bottom: 1rem;
-max-width: 700px;
-margin-left: auto;
-margin-right: auto;
-}
-
-.faq-item h4 {
-color: var(--green-dark);
-margin-bottom: 0.5rem;
-}
-
-/* About Section */
-.about-section {
-background-color: var(--green-dark);
-color: var(--white);
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 3rem;
-align-items: center;
-}
-
-.about-section h2 {
-font-size: 2.2rem;
-margin-bottom: 1rem;
-}
-
-.quote-box {
-background: rgba(255,255,255,0.1);
-padding: 1.5rem;
-border-radius: 16px;
-border-left: 4px solid var(--brown);
-font-style: italic;
-}
-
-/* Reviews Section */
-.reviews-section {
-text-align: center;
-}
-
-/* Contact Section */
-.contact-container {
-display: grid;
-grid-template-columns: 1fr 1fr;
-gap: 2rem;
-max-width: 900px;
-margin: 0 auto;
-}
-
-.contact-info-card {
-background: var(--brown);
-color: var(--white);
-padding: 2rem;
-border-radius: 20px;
-}
-
-.contact-info-card h3 {
-font-size: 1.6rem;
-margin-bottom: 1rem;
-}
-
-.contact-info-card a {
-color: var(--white);
-}
-
-.contact-form-card {
-background: var(--white);
-padding: 2rem;
-border-radius: 20px;
-}
-
-.form-group {
-margin-bottom: 1rem;
-}
-
-.form-group label {
-display: block;
-font-size: 0.85rem;
-font-weight: 700;
-color: var(--green-dark);
-margin-bottom: 0.4rem;
-}
-
-.form-group input, .form-group select, .form-group textarea {
-width: 100%;
-padding: 10px;
-border: 1px solid #ddd;
-border-radius: 10px;
-background: #FDFBF7;
-font-family: inherit;
-}
-
-footer {
-text-align: center;
-padding: 2rem;
-background: var(--bg-light);
-border-top: 1px solid #E5E0D8;
-color: var(--green-text);
-font-size: 0.9rem;
-}
-
-footer a {
-color: var(--green-dark);
-font-weight: 700;
-text-decoration: none;
-}
-
-@media (max-width: 768px) {
-/* Inverse l'ordre : le logo passe AU-DESSUS du texte */
-.hero {
-grid-template-columns: 1fr;
-display: flex;
-flex-direction: column-reverse;
-gap: 1.5rem;
-padding-top: 1rem;
-}
-
-/* Réduit la taille du titre principal sur mobile */
-.hero-h1 {
-font-size: 1.8rem;
-text-align: center;
-}
-  }
-</style>
-</head>
-<body>
-
-<!-- Header -->
-<header>
-<a href="#" class="logo-container">
-<img src="assets/logo.png" alt="Logo Mémé et Pépé">
-<div class="logo-text">Mémé et Pépé<br><span style="font-weight:400; font-size:0.85rem;">aux petits oignons</span></div>
-</a>
-<nav>
-<a href="#services">Services</a>
-<a href="#zone">Zone</a>
-<a href="#comment-ca-marche">Comment ça marche</a>
-<a href="#faq">FAQ</a>
-<a href="#contact">Contact</a>
-<a href="https://www.facebook.com/profile.php?id=61593229990750" target="_blank">Facebook</a>
-</nav>
-<a href="https://wa.me/33645910971" class="btn-whatsapp-nav" target="_blank">💬 WhatsApp</a>
-</header>
-
-<!-- Hero Section -->
-<section class="hero">
-<div>
-<h1 class="hero-h1">Les courses faites, la route assurée, <span>un vrai coup de main</span> au quotidien.</h1>
-<p class="hero-p">Je fais les courses de vos proches, avec ou sans eux, je les range dans le frigo, et je conduis vos aînés là où ils ont besoin d'aller. Simple, humain, sans prise de tête.</p>
-<div class="hero-buttons">
-<a href="https://wa.me/33645910971" class="btn-primary" target="_blank">💬 Écrire sur WhatsApp</a>
-<a href="https://calendar.app.google/18DpsoKCNY5HNhXq7" class="btn-secondary" target="_blank">📅 Prendre RDV en ligne</a>
-</div>
-<ul class="hero-info-list">
-<li>• Basé à Lezennes</li>
-<li>• Intervention dans un rayon de 8 km</li>
-<li>• Du lundi au vendredi</li>
-</ul>
-</div>
-<div class="hero-card">
-<img src="assets/logo.png" alt="Illustration Mémé et Pépé">
-<p style="font-style: italic; color: var(--green-dark); font-weight: 700;">« Coup de main et coup de fourchette »</p>
-</div>
-</section>
-
-<!-- Services -->
-<section id="services" style="padding-top: 2rem;">
-<span class="subtitle-tag">• Ce que je fais pour vous</span>
-<h2 class="section-title">Trois façons de vous simplifier la vie</h2>
-<p class="section-desc">Des services pensés pour le quotidien des personnes âgées, à leur rythme.</p>
-
-<div class="banner-visite">
-<div style="font-size: 1.5rem;">📋</div>
-<div>
-<h3>Une première visite, pour bien vous connaître</h3>
-<p>Avant de commencer, on prend le temps d'un premier rendez-vous chez vous : vos habitudes, vos marques préférées, ce que vous aimez ou pas. Ça se fait en face à face, pour que je note bien vos préférences dès le départ.</p>
-</div>
-</div>
-
-<div class="services-grid">
-
-  <div class="service-card">
-      <div class="service-tag">SERVICE 01</div>
-      <h3 class="service-title">🛒 Les courses</h3>
-      <p>Je fais les courses avec vous ou à votre place, selon ce qui vous convient le mieux.</p>
-      <ul class="service-list">
-        <li>— Avec vous, à votre rythme</li>
-        <li>— Ou seul(e), sur votre liste</li>
-        <li>— Rangement dans le frigo inclus</li>
-      </ul>
-      <div class="price">22 €/heure</div>
-      <div style="color: #16a34a; font-weight: bold; margin-top: 4px;">Soit 11 €/h après crédit d'impôt</div>
-      <div class="price-detail" style="margin-top: 6px; color: #64748b; font-size: 0.85em;">+ 0,60 €/km (trajet magasin)</div>
-</div>
-        
-  <div class="service-card">
-      <div class="service-tag">SERVICE 02</div>
-      <h3 class="service-title">🚗 Transport</h3>
-      <p>Rendez-vous médicaux, coiffeur, famille, courses lointaines : je vous conduis et vous dépose où vous en avez besoin.</p>
-      <ul class="service-list">
-        <li>— Prise en charge à domicile</li>
-        <li>— Retour assuré</li>
-        <li>— Dans un rayon de 8 km</li>
-      </ul>
-      <div class="price">18 €/heure</div>
-      <div style="color: #16a34a; font-weight: bold; margin-top: 4px;">Soit 9 €/h après crédit d'impôt</div>
-      <div class="price-detail" style="margin-top: 6px; color: #64748b; font-size: 0.85em;">+ 0,60 €/km</div>
-  </div>
-
-  <div class="service-card disabled">
-    <div class="badge-soon">🚧 Pas encore disponible</div>
-    <div>
-      <div class="service-tag" style="margin-top: 20px;">SERVICE 03</div>
-      <h3 class="service-title">🍲 Repas à domicile</h3>
-      <p>Un bon petit plat maison préparé et servi chez vous. Ce service n'est pas encore lancé, il arrivera prochainement — restez à l'écoute !</p>
-      <ul class="service-list">
-        <li>— Repas faits maison</li>
-        <li>— Adaptés à vos goûts</li>
-        <li>— Arrive bientôt</li>
-      </ul>
-    </div>
-  </div>
-
-</div>
-
-<p class="tax-credit-notice">💶 Ces services sont éligibles au crédit d'impôt de 50% — voir la <a href="#faq" style="color:var(--brown);">FAQ</a></p>
- 
-<!-- Zone -->
-<section id="zone" class="zone-section">
-<span class="subtitle-tag">• ZONE D'INTERVENTION</span>
-<h2 class="section-title">Une aide de proximité, tout autour de Lezennes</h2>
-<p class="section-desc">J'interviens dans un rayon d'environ 8 km autour de Lezennes — assez proche pour arriver vite, assez large pour couvrir tout le quartier.</p>
-<div class="city-pills">
-<span class="pill">Lezennes</span>
-<span class="pill">Lille</span>
-<span class="pill">Hellemmes</span>
-<span class="pill">Villeneuve-d'Ascq</span>
-<span class="pill">Faches-Thumesnil</span>
-<span class="pill">et alentours</span>
-</div>
-  <!-- Carte Google Maps Lezennes -->
-<div style="margin-top: 2rem; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
-<iframe
-width="100%"
-height="300"
-style="border:0;"
-loading="lazy"
-allowfullscreen
-src="https://maps.google.com/maps?q=Lezennes&t=&z=13&ie=UTF8&iwloc=&output=embed">
-</iframe>
-</div>
-</section>
-
-<!-- How it works -->
-<section id="comment-ca-marche">
-<span class="subtitle-tag">• SIMPLE COMME BONJOUR</span>
-<h2 class="section-title">Comment ça marche</h2>
-<div class="steps-grid">
-<div class="step-card">
-<div class="step-num">1</div>
-<h4>Vous écrivez</h4>
-<p>Sur WhatsApp ou via le formulaire du site, en quelques mots.</p>
-</div>
-<div class="step-card">
-<div class="step-num">2</div>
-<h4>On en parle</h4>
-<p>On regarde ensemble ce dont vous avez besoin et quand.</p>
-</div>
-<div class="step-card">
-<div class="step-num">3</div>
-<h4>Je passe</h4>
-<p>Courses, trajet ou les deux — j'arrive à l'heure convenue.</p>
-</div>
-<div class="step-card">
-<div class="step-num">4</div>
-<h4>Tout est rangé</h4>
-<p>Les courses sont dans le frigo, vous n'avez rien à faire.</p>
-</div>
-</div>
-</section>
-
-<section id="faq" class="faq-section">
-    <h2>Foire Aux Questions</h2>
-
-    <div class="faq-container">
-        
-        <!-- Question 1 : Disponibilités -->
-        <details class="faq-item">
-            <summary> Quelles sont vos disponibilités ?</summary>
-            <div class="faq-answer">
-                <p>Je suis disponible du lundi au vendredi, de 9h à 17h. Les créneaux peuvent être adaptés en fonction de vos besoins spécifiques lors de notre premier échange.</p>
-            </div>
-        </details>
-
-        <!-- Question 2 : Première rencontre -->
-        <details class="faq-item">
-            <summary> Comment se déroule la première rencontre ?</summary>
-            <div class="faq-answer">
-                <p>La première visite à votre domicile est gratuite et sans engagement. Elle permet de faire connaissance, d'évaluer vos besoins et d'expliquer le fonctionnement des services et de l'Avance Immédiate.</p>
-            </div>
-        </details>
-
-        <!-- Question 3 : Engagement -->
-        <details class="faq-item">
-            <summary> Y a-t-il un engagement ou un contrat sur la durée ?</summary>
-            <div class="faq-answer">
-                <p>Non, aucun engagement de durée. Vous faites appel à mes services selon vos besoins, que ce soit pour une prestation ponctuelle ou régulière.</p>
-            </div>
-        </details>
-
-        <!-- Question 4 : Présence pendant les courses -->
-        <details class="faq-item">
-            <summary> Faut-il être présent(e) pendant les courses ?</summary>
-            <div class="faq-answer">
-                <p>C'est comme vous préférez ! Je peux vous accompagner pour faire les courses ensemble, ou bien réaliser les achats seule à partir de votre liste de courses. Pour le règlement des marchandises, il s'effectue directement avant le départ par chèque ou espèces, et je vous remets le ticket de caisse original au retour.</p>
-            </div>
-        </details>
-
-        <!-- Question 5 : Modes de paiement (Mise à jour) -->
-        <details class="faq-item">
-            <summary> Quels sont vos moyens de paiement ?</summary>
-            <div class="faq-answer">
-                <p>
-                    Vous avez deux options pour le règlement des prestations de service :<br>
-                    • <strong>Par Avance Immédiate URSSAF</strong> : L'URSSAF prélève directement uniquement 50 % sur votre compte bancaire (vous bénéficiez immédiatement du crédit d'impôt sans rien avancer).<br>
-                    • <strong>Par paiement classique (Chèque ou Virement)</strong> : Vous me réglez l'intégralité de la prestation, et je vous délivre une attestation fiscale annuelle pour récupérer vos 50 % lors de votre déclaration d'impôts.
-                </p>
-            </div>
-        </details>
-
-    </div>
-</section>
-
-<!-- About -->
-<section class="about-section">
-<div>
-<span class="subtitle-tag" style="color:#D5E2D0;">• QUI JE SUIS</span>
-<h2>Bonjour, moi c'est Lisa</h2>
-<p style="margin-bottom: 1rem;">J'ai créé Mémé et Pépé aux petits oignons parce que je crois que les petits gestes du quotidien — des courses bien faites, un trajet en toute sécurité — comptent énormément pour rester chez soi en toute sérénité.</p>
-<p>Je suis basée à Lezennes, et j'aime prendre le temps de bien connaître chaque personne que j'accompagne : ses habitudes, ses préférences, son rythme.</p>
-</div>
-<div class="quote-box">
-« Coup de main et coup de fourchette. »
-</div>
-</section>
-
-<!-- Reviews -->
-<section class="reviews-section">
-<span class="subtitle-tag">• VOS RETOURS</span>
-<h2 class="section-title">Avis clients</h2>
-<p class="section-desc">Les avis sont directement laissés par les clients sur notre page Facebook — c'est rapide et ça compte beaucoup pour rassurer les prochains.</p>
-<a href="https://www.facebook.com/profile.php?id=61593229990750" class="btn-primary" target="_blank">🔥 Laisser un avis sur Facebook</a>
-</section>
-
-<!-- Contact -->
-<section id="contact" style="background-color: var(--bg-light);">
-<div class="contact-container">
-<div class="contact-info-card">
-<h3>Une envie, un besoin ?</h3>
-<p style="margin-bottom: 1.5rem;">Écrivez-moi, je réponds volontiers à toutes vos questions et vous rappelle si besoin.</p>
-
-<a href="https://wa.me/33645910971" class="btn-primary" style="background:rgba(255,255,255,0.2); width:100%; justify-content:center; margin-bottom:1.5rem;" target="_blank">💬 Écrire sur WhatsApp</a>
-<a href="mailto:memeetpepe59@gmail.com" class="btn-primary" style="background:rgba(255,255,255,0.2); width:100%; justify-content:center; margin-bottom:1.5rem;">✉️ Envoyer un email</a>
-
-<div style="font-size:0.9rem; line-height:1.8;">
-<p><strong>Numéro :</strong> 06 45 91 09 71</p>
-<p><strong>Email :</strong> memeetpepe59@gmail.com</p>
-<p><strong>Horaires :</strong> du lundi au vendredi</p>
-<p><strong>Zone :</strong> Lezennes et environs (8 km)</p>
-</div>
-</div>
-
-<div class="contact-form-card">
-<h3 style="color:var(--green-dark); margin-bottom:0.5rem;">Demander un devis / RDV</h3>
-<p style="font-size:0.85rem; color:var(--green-text); margin-bottom:1rem;">Laissez vos coordonnées ou planifiez directement un créneau.</p>
-
-<a href="https://calendar.app.google/18DpsoKCNY5HNhXq7" class="btn-primary" style="width:100%; justify-content:center; margin-bottom:1.5rem;" target="_blank">📅 Réserver dans mon agenda</a>
-
-<form action="mailto:memeetpepe59@gmail.com" method="post" enctype="text/plain">
-<div class="form-group">
-<label>Votre nom</label>
-<input type="text" name="nom" required placeholder="Votre nom complet">
-</div>
-<div class="form-group">
-<label>Votre téléphone</label>
-<input type="tel" name="telephone" required placeholder="06 00 00 00 00">
-</div>
-<div class="form-group">
-<label>Votre commune</label>
-<input type="text" name="commune" placeholder="Lezennes, Lille...">
-</div>
-<div class="form-group">
-<label>De quoi avez-vous besoin ?</label>
-<select name="service">
-<option>Courses</option>
-<option>Transport</option>
-<option>Les deux</option>
-</select>
-</div>
-<div class="form-group">
-<label>Précisez votre demande</label>
-<textarea name="message" rows="3" placeholder="Ex : besoin de courses chaque mardi..."></textarea>
-</div>
-<button type="submit" class="btn-primary" style="width:100%; border:none; cursor:pointer;">Envoyer le message</button>
-</form>
-</div>
-</div>
-</section>
-
-<!-- Footer -->
-<footer>
-<div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:0.5rem;">
-<img src="assets/logo.png" alt="Logo" style="width:30px; height:30px; border-radius:50%;">
-<strong>Mémé et Pépé aux petits oignons</strong>
-</div>
-<p>Lezennes & environs • 06 45 91 09 71 • memeetpepe59@gmail.com</p>
-<p style="margin-top:0.5rem;"><a href="https://www.facebook.com/profile.php?id=61593229990750" target="_blank">Suivez-nous sur Facebook</a></p>
-</footer>
-  
-<style>
-  /* 1. Supprime le contour visuel au clic */
-  *, *::before, *::after {
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-light: #F8F5EE;
+      --bg-green-light: #E4ECE1;
+      --green-dark: #2F4F39;
+      --green-text: #3D5A45;
+      --brown: #C06B3E;
+      --brown-hover: #A5572E;
+      --card-bg: #FAF8F3;
+      --text-main: #333333;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    *, *::before, *::after {
       outline: none !important;
       -webkit-tap-highlight-color: transparent;
-  }
+    }
 
-  /* 2. Désactive la sélection pour éviter le curseur de texte */
-  body, p, h1, h2, h3, h4, span, div, section, img {
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    body, p, h1, h2, h3, h4, span, div, section, img {
       user-select: none !important;
       -webkit-user-select: none !important;
       cursor: default !important;
-  }
+    }
 
-  /* 3. Garde la petite main sur les boutons, liens et la FAQ */
-  summary, summary *, button, a, .btn {
+    summary, summary *, button, a, .btn, input, select, textarea {
       cursor: pointer !important;
-      user-select: none !important;
-      -webkit-user-select: none !important;
-  }
-</style>
-<footer>
-        <div style="background-color: #f9f9f9; padding: 15px; text-align: center; font-size: 13px; color: #555; border-top: 1px solid #ddd; margin-top: 40px;">
-            <p>
-                <strong>Activité :</strong> Courses, aide à domicile et transport de proximité pour personnes âgées &nbsp;|&nbsp; 
-                <strong>SIRET :</strong> 13249074900018 &nbsp;|&nbsp;
-                <a href="mentions.html" style="color: #2f4f39; text-decoration: underline; font-weight: bold;">Mentions légales</a>
-              <a href="politique-confidentialite.html" style="color: #2f4f39; text-decoration: underline; font-weight: bold;">Politique de confidentialité</a>
-            </p>
-            <p style="font-size: 11px; color: #777; margin-top: 5px;">
-                © 2026 Mémé et Pépé - Tous droits réservés.
-            </p>
+    }
+
+    input, textarea {
+      cursor: text !important;
+      user-select: text !important;
+      -webkit-user-select: text !important;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: var(--bg-light);
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(47, 79, 57, 0.08);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-container img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo-text {
+      font-weight: 800;
+      color: var(--green-dark);
+      font-size: 1.1rem;
+      line-height: 1.2;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--green-dark);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn-whatsapp-nav {
+      background-color: var(--brown);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Sections Globales */
+    section {
+      padding: 4rem 5%;
+    }
+
+    .subtitle-tag {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--brown);
+      margin-bottom: 0.5rem;
+      display: block;
+      text-align: center;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      color: var(--green-dark);
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      text-align: center;
+      color: var(--green-text);
+      max-width: 650px;
+      margin: 0 auto 3rem auto;
+    }
+
+    /* Micro-animations */
+    .service-card, .btn-primary, .btn-secondary, .hero-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover, .hero-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .btn-primary:hover, .btn-secondary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(192, 107, 62, 0.3);
+    }
+
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+      padding-top: 2rem;
+    }
+
+    .hero-h1 {
+      font-size: 2.5rem;
+      color: var(--green-dark);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-h1 span {
+      color: var(--brown);
+      text-decoration: underline;
+    }
+
+    .hero-p {
+      color: var(--green-text);
+      font-size: 1.1rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background-color: var(--brown);
+      color: var(--white);
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--green-dark);
+      border: 2px solid var(--green-dark);
+      padding: 12px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-info-list {
+      list-style: none;
+      color: var(--green-text);
+      font-size: 0.95rem;
+    }
+
+    .hero-info-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .hero-card img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+
+    /* Section Services */
+    .banner-visite {
+      background-color: var(--bg-green-light);
+      border-radius: 20px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      display: flex;
+      gap: 15px;
+      align-items: flex-start;
+    }
+
+    .banner-visite h3 {
+      color: var(--green-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background-color: var(--card-bg);
+      border-radius: 20px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      border: 1px solid rgba(47, 79, 57, 0.08);
+    }
+
+    .service-card.disabled {
+      background-color: var(--bg-green-light);
+      border: 2px dashed var(--green-text);
+    }
+
+    .badge-soon {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: var(--brown);
+      color: white;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 12px;
+    }
+
+    .service-tag {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #999;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-title {
+      font-size: 1.35rem;
+      color: var(--green-dark);
+      margin-bottom: 0.8rem;
+    }
+
+    .service-list {
+      list-style: none;
+      margin: 1rem 0;
+      color: var(--green-text);
+      font-size: 0.95rem;
+    }
+
+    .service-list li {
+      margin-bottom: 0.45rem;
+    }
+
+    .price {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--brown);
+      margin-top: 1rem;
+    }
+
+    .price-tax {
+      color: #16a34a;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-top: 4px;
+    }
+
+    .price-detail {
+      font-size: 0.85rem;
+      color: #64748b;
+      font-weight: 600;
+      margin-top: 6px;
+    }
+
+    .tax-credit-notice {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+      color: var(--green-text);
+    }
+
+    /* Zone Section */
+    .zone-section {
+      background-color: var(--bg-green-light);
+      text-align: center;
+    }
+
+    .city-pills {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .pill {
+      background: var(--white);
+      color: var(--green-dark);
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    /* How it works */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 16px;
+    }
+
+    .step-num {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--green-text);
+      opacity: 0.5;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card h4 {
+      color: var(--green-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    /* FAQ */
+    .faq-section {
+      background-color: var(--bg-green-light);
+    }
+
+    .faq-item {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      max-width: 750px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .faq-item summary {
+      font-weight: 700;
+      color: var(--green-dark);
+      font-size: 1.05rem;
+    }
+
+    .faq-answer {
+      margin-top: 0.8rem;
+      color: var(--green-text);
+    }
+
+    /* About Section */
+    .about-section {
+      background-color: var(--green-dark);
+      color: var(--white);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .about-section h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .quote-box {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 16px;
+      border-left: 4px solid var(--brown);
+      font-style: italic;
+      font-size: 1.15rem;
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      text-align: center;
+    }
+
+    /* Contact Section */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .contact-info-card {
+      background: var(--brown);
+      color: var(--white);
+      padding: 2rem;
+      border-radius: 20px;
+    }
+
+    .contact-info-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-info-card a {
+      color: var(--white);
+    }
+
+    .contact-form-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #FDFBF7;
+      font-family: inherit;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 5%;
+      background: var(--bg-light);
+      border-top: 1px solid #E5E0D8;
+      color: var(--green-text);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--green-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .legal-bar {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid #ddd;
+      font-size: 13px;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        display: none !important;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 1.5rem;
+        padding-top: 1rem;
+      }
+
+      .hero-h1 {
+        font-size: 1.8rem;
+        text-align: center;
+      }
+
+      .about-section, .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="logo-container">
+      <img src="assets/logo.png" alt="Logo Mémé et Pépé">
+      <div class="logo-text">Mémé et Pépé<br><span style="font-weight:400; font-size:0.85rem;">aux petits oignons</span></div>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#zone">Zone</a>
+      <a href="#comment-ca-marche">Comment ça marche</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.facebook.com/profile.php?id=61593229990750" target="_blank">Facebook</a>
+    </nav>
+    <a href="https://wa.me/33645910971" class="btn-whatsapp-nav" target="_blank">💬 WhatsApp</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1 class="hero-h1">Les courses livrées, le linge soigné et vos compagnons promenés : <span>un vrai coup de main</span> au quotidien.</h1>
+      <p class="hero-p">Je fais vos courses selon votre liste et je les range dans le frigo, je m'occupe de votre lessive et de votre repassage, et je sors vos animaux de compagnie. Simple, humain et sans prise de tête.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/33645910971" class="btn-primary" target="_blank">💬 Écrire sur WhatsApp</a>
+        <a href="https://calendar.app.google/18DpsoKCNY5HNhXq7" class="btn-secondary" target="_blank">📅 Prendre RDV en ligne</a>
+      </div>
+      <ul class="hero-info-list">
+        <li>• Basé à Lezennes</li>
+        <li>• Intervention dans un rayon de 6 km</li>
+        <li>• Du lundi au vendredi</li>
+      </ul>
+    </div>
+    <div class="hero-card">
+      <img src="assets/logo.png" alt="Illustration Mémé et Pépé">
+      <p style="font-style: italic; color: var(--green-dark); font-weight: 700;">« Coup de main et coup de fourchette »</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="padding-top: 2rem;">
+    <span class="subtitle-tag">• Ce que je fais pour vous</span>
+    <h2 class="section-title">Mes services du quotidien</h2>
+    <p class="section-desc">Des coups de main pratiques, à domicile ou en extérieur, adaptés à votre rythme.</p>
+
+    <div class="banner-visite">
+      <div style="font-size: 1.5rem;">📋</div>
+      <div>
+        <h3>Une première visite gratuite, pour bien vous connaître</h3>
+        <p>Avant de commencer, on prend le temps d'un premier rendez-vous chez vous : vos habitudes, vos préférences de courses ou d'entretien du linge, et le caractère de votre animal. Ça se fait en face à face, sans engagement.</p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div>
+          <div class="service-tag">SERVICE 01</div>
+          <h3 class="service-title">🛒 Livraison de courses</h3>
+          <p>Je réalise vos courses seule à partir de votre liste et je vous les livre directement chez vous.</p>
+          <ul class="service-list">
+            <li>— Courses effectuées selon votre liste</li>
+            <li>— Livraison à domicile</li>
+            <li>— Rangement dans le frigo inclus</li>
+          </ul>
         </div>
-    </footer>
-    </html>
+        <div>
+          <div class="price">26 €/heure</div>
+          <div class="price-tax">Soit 13 €/h après crédit d'impôt*</div>
+          <div class="price-detail">+ 0,60 €/km (trajet magasin) <em>— soit 0,30 €/km*</em></div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="service-tag">SERVICE 02</div>
+          <h3 class="service-title">🧺 Lessive & Repassage</h3>
+          <p>Un linge propre, bien plié et soigneusement repassé à votre domicile, selon vos habitudes.</p>
+          <ul class="service-list">
+            <li>— Tri, lancement et étendage de la lessive</li>
+            <li>— Repassage soigné</li>
+            <li>— Pliage et rangement</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">26 €/heure</div>
+          <div class="price-tax">Soit 13 €/h après crédit d'impôt*</div>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div>
+          <div class="service-tag">SERVICE 03</div>
+          <h3 class="service-title">🐾 Sortie des animaux</h3>
+          <p>Balade et soins de proximité pour vos chiens et animaux de compagnie quand vous ne pouvez pas sortir.</p>
+          <ul class="service-list">
+            <li>— Promenade de 30 minutes</li>
+            <li>— À proximité de votre domicile</li>
+            <li>— Eau fraîche et attention garanties</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">15 € / 30 min</div>
+          <div class="price-tax">Soit 7,50 € après crédit d'impôt*</div>
+        </div>
+      </div>
+
+      <div class="service-card disabled">
+        <div class="badge-soon">🚧 Pas encore disponible</div>
+        <div>
+          <div class="service-tag" style="margin-top: 20px;">SERVICE 04</div>
+          <h3 class="service-title">🍲 Repas à domicile</h3>
+          <p>Un bon petit plat maison préparé et servi chez vous. Ce service n'est pas encore lancé, il arrivera prochainement — restez à l'écoute !</p>
+          <ul class="service-list">
+            <li>— Repas faits maison</li>
+            <li>— Adaptés à vos goûts</li>
+            <li>— Arrive bientôt</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="tax-credit-notice">💶 *Services éligibles au crédit d'impôt de 50 % <strong>selon éligibilité</strong> — voir la <a href="#faq" style="color:var(--brown);">FAQ</a></p>
+  </section>
+
+  <!-- Zone -->
+  <section id="zone" class="zone-section">
+    <span class="subtitle-tag">• ZONE D'INTERVENTION</span>
+    <h2 class="section-title">Une aide de proximité, tout autour de Lezennes</h2>
+    <p class="section-desc">J'interviens dans un rayon d'environ 6 km autour de Lezennes — assez proche pour arriver vite, assez large pour couvrir tout le secteur.</p>
+    <div class="city-pills">
+      <span class="pill">Lezennes</span>
+      <span class="pill">Lille</span>
+      <span class="pill">Hellemmes</span>
+      <span class="pill">Villeneuve-d'Ascq</span>
+      <span class="pill">Faches-Thumesnil</span>
+      <span class="pill">et alentours (6 km)</span>
+    </div>
+    <!-- Carte Google Maps Lezennes -->
+    <div style="margin-top: 2rem; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+      <iframe
+        width="100%"
+        height="300"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen
+        src="https://maps.google.com/maps?q=Lezennes&t=&z=13&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="comment-ca-marche">
+    <span class="subtitle-tag">• SIMPLE COMME BONJOUR</span>
+    <h2 class="section-title">Comment ça marche</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h4>Vous écrivez</h4>
+        <p>Sur WhatsApp ou via le formulaire du site, en quelques mots.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h4>On en parle</h4>
+        <p>On regarde ensemble ce dont vous avez besoin et quand.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h4>J'interviens</h4>
+        <p>Courses livrées, linge repassé ou balade de votre compagnon à l'heure convenue.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <h4>Vous profitez</h4>
+        <p>Tout est rangé et fait avec soin, vous n'avez plus qu'à vous reposer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq-section">
+    <span class="subtitle-tag">• QUESTIONS FRÉQUENTES</span>
+    <h2 class="section-title">Foire Aux Questions</h2>
+
+    <div class="faq-container">
+      <details class="faq-item">
+        <summary>Quelles sont vos disponibilités ?</summary>
+        <div class="faq-answer">
+          <p>Je suis disponible du lundi au vendredi, de 9h à 17h. Les créneaux peuvent être adaptés en fonction de vos besoins spécifiques lors de notre premier échange.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Comment se déroule la première rencontre ?</summary>
+        <div class="faq-answer">
+          <p>La première visite à votre domicile est gratuite et sans engagement. Elle permet de faire connaissance, d'évaluer vos besoins et d'expliquer le fonctionnement des services et du crédit d'impôt.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Y a-t-il un engagement ou un contrat sur la durée ?</summary>
+        <div class="faq-answer">
+          <p>Non, aucun engagement de durée. Vous faites appel à mes services selon vos besoins, que ce soit pour une prestation ponctuelle ou régulière.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Comment se déroulent les courses et le règlement des achats ?</summary>
+        <div class="faq-answer">
+          <p>Je réalise les courses seule à partir de votre liste, puis je vous les livre et les range dans votre frigo. Pour le règlement des marchandises, il s'effectue directement avant le départ par chèque ou espèces, et je vous remets le ticket de caisse original au retour.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Comment fonctionne le crédit d'impôt de 50 % ?</summary>
+        <div class="faq-answer">
+          <p>
+            Les prestations de services à la personne ouvrent droit au crédit d'impôt de 50 % <strong>selon votre éligibilité</strong> (notamment pour les prestations réalisées au domicile, et sous conditions de dépendance pour la promenade des animaux de compagnie).<br><br>
+            Pour le règlement de la prestation, deux options s'offrent à vous :<br>
+            — <strong>Par Avance Immédiate URSSAF</strong> (si éligible) : l'URSSAF prélève directement uniquement 50 % sur votre compte bancaire.<br>
+            — <strong>Par paiement classique (Chèque ou Virement)</strong> : vous réglez l'intégralité de la prestation et je vous délivre une attestation fiscale annuelle pour récupérer vos 50 % lors de votre déclaration d'impôts.
+          </p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about-section">
+    <div>
+      <span class="subtitle-tag" style="color:#D5E2D0; text-align:left;">• QUI JE SUIS</span>
+      <h2>Bonjour, moi c'est Lisa</h2>
+      <p style="margin-bottom: 1rem;">J'ai créé Mémé et Pépé aux petits oignons parce que je crois que les petits gestes du quotidien — des courses livrées et rangées, du linge bien repassé, un compagnon à quatre pattes promené — comptent énormément pour rester chez soi en toute sérénité.</p>
+      <p>Je suis basée à Lezennes, et j'aime prendre le temps de bien connaître chaque personne que j'accompagne : ses habitudes, ses préférences, son rythme.</p>
+    </div>
+    <div class="quote-box">
+      « Coup de main et coup de fourchette. »
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews-section">
+    <span class="subtitle-tag">• VOS RETOURS</span>
+    <h2 class="section-title">Avis clients</h2>
+    <p class="section-desc">Les avis sont directement laissés par les clients sur notre page Facebook — c'est rapide et ça compte beaucoup pour rassurer les prochains.</p>
+    <a href="https://www.facebook.com/profile.php?id=61593229990750" class="btn-primary" target="_blank">🔥 Laisser un avis sur Facebook</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background-color: var(--bg-light);">
+    <div class="contact-container">
+      <div class="contact-info-card">
+        <h3>Une envie, un besoin ?</h3>
+        <p style="margin-bottom: 1.5rem;">Écrivez-moi, je réponds volontiers à toutes vos questions et vous rappelle si besoin.</p>
+
+        <a href="https://wa.me/33645910971" class="btn-primary" style="background:rgba(255,255,255,0.2); width:100%; justify-content:center; margin-bottom:1rem;" target="_blank">💬 Écrire sur WhatsApp</a>
+        <a href="mailto:memeetpepe59@gmail.com" class="btn-primary" style="background:rgba(255,255,255,0.2); width:100%; justify-content:center; margin-bottom:1.5rem;">✉️ Envoyer un email</a>
+
+        <div style="font-size:0.9rem; line-height:1.8;">
+          <p><strong>Numéro :</strong> 06 45 91 09 71</p>
+          <p><strong>Email :</strong> memeetpepe59@gmail.com</p>
+          <p><strong>Horaires :</strong> du lundi au vendredi</p>
+          <p><strong>Zone :</strong> Lezennes et environs (6 km)</p>
+        </div>
+      </div>
+
+      <div class="contact-form-card">
+        <h3 style="color:var(--green-dark); margin-bottom:0.5rem;">Demander un devis / RDV</h3>
+        <p style="font-size:0.85rem; color:var(--green-text); margin-bottom:1rem;">Laissez vos coordonnées ou planifiez directement un créneau.</p>
+
+        <a href="https://calendar.app.google/18DpsoKCNY5HNhXq7" class="btn-primary" style="width:100%; justify-content:center; margin-bottom:1.5rem;" target="_blank">📅 Réserver dans mon agenda</a>
+
+        <form action="mailto:memeetpepe59@gmail.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label>Votre nom</label>
+            <input type="text" name="nom" required placeholder="Votre nom complet">
+          </div>
+          <div class="form-group">
+            <label>Votre téléphone</label>
+            <input type="tel" name="telephone" required placeholder="06 00 00 00 00">
+          </div>
+          <div class="form-group">
+            <label>Votre commune</label>
+            <input type="text" name="commune" placeholder="Lezennes, Lille...">
+          </div>
+          <div class="form-group">
+            <label>De quoi avez-vous besoin ?</label>
+            <select name="service">
+              <option selected>Livraison de courses</option>
+              <option>Lessive & Repassage</option>
+              <option>Sortie des animaux</option>
+              <option>Plusieurs services</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Précisez votre demande</label>
+            <textarea name="message" rows="3" placeholder="Ex : livraison de courses chaque mardi, repassage..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%; border:none; justify-content:center;">Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div style="display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:0.5rem;">
+      <img src="assets/logo.png" alt="Logo" style="width:30px; height:30px; border-radius:50%;">
+      <strong>Mémé et Pépé aux petits oignons</strong>
+    </div>
+    <p>Lezennes & environs (6 km) • 06 45 91 09 71 • memeetpepe59@gmail.com</p>
+    <p style="margin-top:0.5rem;"><a href="https://www.facebook.com/profile.php?id=61593229990750" target="_blank">Suivez-nous sur Facebook</a></p>
+
+    <div class="legal-bar">
+      <p>
+        <strong>Activité :</strong> Livraison de courses, entretien du linge et promenade d'animaux de compagnie &nbsp;|&nbsp;
+        <strong>SIRET :</strong> 13249074900018 &nbsp;|&nbsp;
+        <a href="mentions.html" style="text-decoration: underline;">Mentions légales</a> &nbsp;|&nbsp;
+        <a href="politique-confidentialite.html" style="text-decoration: underline;">Politique de confidentialité</a>
+      </p>
+      <p style="font-size: 11px; color: #777; margin-top: 5px;">
+        © 2026 Mémé et Pépé aux petits oignons - Tous droits réservés.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
